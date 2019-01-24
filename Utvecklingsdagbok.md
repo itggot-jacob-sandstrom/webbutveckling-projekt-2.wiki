@@ -1,3 +1,12 @@
+## 2018-01-24 eftermiddag
+### Vad har jag gjort?
+* Jag har skapat en layout för all min data så att den nu kan skrivas ut på respektive sidor om man lägger till mer. Jag har även skapat en del undantag så att sidan inte crashar när viss data inte finns där den borde.
+### Vad ska jag göra? 
+* fylla på med mer data samt göra sidan snyggare och använda media queries för att sidan ska se bra ut på pc dator.
+### vad har jag haft för problem ?
+* Jag fick lite problem när jag skulle displaya recepten då jag försökte använda .map när jag inte borde. När jag insåg att det var det som var felet löste det sig ganska snabbt.
+
+
 ## 2018-01-24
 ### Vad har jag gjort?
 * lagt till bilder och ändrat lite på dessa för att göra dem mörkare. skapat en dropdown meny.
