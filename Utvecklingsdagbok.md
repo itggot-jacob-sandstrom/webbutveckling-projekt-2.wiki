@@ -1,3 +1,11 @@
+## 2018-01-27
+### Vad har jag gjort?
+* Designat för större skärm än 800px genom att ändra dropdownmenyerna så att de täcker hela skärmen och stängs ner med ett kryss uppe i vänstra hörnet. jag har även lagt till fler bilder och gjort en knapp som tar dig till toppen av sidan på mobil.
+### Vad ska jag göra? 
+* inget jag är klar. Med mer tid skulle jag kunna lägga till mer data.
+### vad har jag haft för problem ?
+* Jag hade väldigt mycket problem med att få krysset att fungera för att stänga ner receptsidan. Detta berodde mest på att jag inte har någon större förståelse för javascript då jag har arbetat ytterst lite med detta. andra problem var t ex att skapa ett grid på förstasidan på pc då detta ville strula och ligga skevt av någon anledning. allt detta löste sig dock till slut.
+
 ## 2018-01-24 eftermiddag
 ### Vad har jag gjort?
 * Jag har skapat en layout för all min data så att den nu kan skrivas ut på respektive sidor om man lägger till mer. Jag har även skapat en del undantag så att sidan inte crashar när viss data inte finns där den borde.
